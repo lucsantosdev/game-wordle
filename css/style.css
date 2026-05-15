@@ -1,3 +1,21 @@
+/* Restart Button Style */
+#restart-btn {
+    background-color: #6AAA64;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 28px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background 0.2s, transform 0.1s;
+}
+
+#restart-btn:hover {
+    background-color: #538d4e;
+    transform: scale(1.05);
+}
 body {
     font-family: Arial, Helvetica, sans-serif;
     text-align: center;
