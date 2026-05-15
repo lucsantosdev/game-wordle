@@ -22,13 +22,14 @@ hr {
     flex-wrap: wrap;
 }
 
-.cell {
-    /*box */
+.tile {
+    /* Box */
     border: 2px solid lightgray;
     width: 60px;
     height: 60px;
     margin: 2.5px;
-    /* text */
+
+    /* Text */
     color: black;
     font-size: 36px;
     font-weight: bold;
@@ -52,23 +53,25 @@ hr {
 .absent {
     background-color: #787C7E;
     color: white;
-    border-color: white;
+    border-color:white;
 }
+
 
 .keyboard-row {
     width: 400px;
+
     margin: 0 auto;
     display: flex;
     flex-wrap: wrap;
 }
 
-.key-cell {
-    /*box */
-    border: 1px solid lightgray;
+.key-tile {
     width: 36px;
     height: 40px;
     margin: 1px;
-    /* text */
+    border: 1px solid lightgray;
+
+    /* Text */
     font-size: 20px;
     font-weight: bold;
     display: flex;
@@ -76,13 +79,13 @@ hr {
     align-items: center;
 }
 
-.enter-key-cell {
-    /*box */
-    border: 1px solid lightgray;
+.enter-key-tile {
     width: 76px;
     height: 40px;
     margin: 1px;
-    /* text */
+    border: 1px solid lightgray;
+
+    /* Text */
     font-size: 20px;
     font-weight: bold;
     display: flex;
