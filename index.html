@@ -8,16 +8,61 @@
 </head>
 
 <body>
-    <h1 id="title">Wordle Game by @lucsantosdev</h1>
-    <hr>
-    <br>
-    <div id="board">
-    </div>
+    <header>
+        <h1 id="title">Wordle Game by @lucsantosdev</h1>
+    </header>
 
-    <br>
-    <h1 id="answer"></h1>
+    <main>
+        <!-- Play Section -->
+        <section id="play-section" class="game-section">
+            <div id="board"></div>
+            <div id="keyboard-container"></div>
+            <h1 id="answer"></h1>
+            <button id="restart-btn" onclick="restartGame()">Restart Game</button>
+        </section>
 
-    <button id="restart-btn" onclick="restartGame()">Restart Game</button>
+        <!-- How to Play Section -->
+        <section id="how-to-play" class="info-section">
+            <h2>How to Play</h2>
+            <ul>
+                <li>Guess the hidden 5-letter word in 6 tries.</li>
+                <li>Each guess must be a valid 5-letter word.</li>
+                <li>After each guess, the color of the tiles will change to show how close your guess was to the word.</li>
+                <li><span class="legend correct">Green</span>: Correct letter, correct spot.</li>
+                <li><span class="legend present">Yellow</span>: Correct letter, wrong spot.</li>
+                <li><span class="legend absent">Gray</span>: Letter not in the word.</li>
+            </ul>
+        </section>
+
+        <!-- Tips Section -->
+        <section id="tips" class="info-section">
+            <h2>Tips for Playing</h2>
+            <ul>
+                <li>Start with a word that uses common vowels and consonants (like "CRANE" or "SLATE").</li>
+                <li>Pay attention to letter positions and color feedback.</li>
+                <li>Eliminate impossible letters as you go.</li>
+                <li>Don't forget: every guess must be a real word!</li>
+            </ul>
+        </section>
+
+        <!-- History Section -->
+        <section id="history" class="info-section">
+            <h2>The History of Wordle</h2>
+            <p>Wordle was created by Josh Wardle in 2021 as a gift for his partner. It quickly became a global sensation, loved for its simplicity, daily challenge, and the joy of sharing results with friends. The game’s viral appeal comes from its blend of logic, language, and a little bit of luck—plus, everyone gets the same word each day!</p>
+            <p>People love Wordle because it’s quick, social, and satisfying. The thrill of solving the puzzle in just a few tries (or the agony of missing by one letter!) keeps players coming back every day.</p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <span>Connect with me:</span>
+            <a href="https://linkedin.com/in/lucsantosdev" target="_blank" class="footer-link">LinkedIn</a>
+            <a href="https://github.com/lucsantosdev" target="_blank" class="footer-link">GitHub</a>
+            <a href="mailto:lucsantosdev@gmail.com" class="footer-link">Email</a>
+            <a href="https://ko-fi.com/lucsantosdev" target="_blank" class="footer-link">Ko-fi</a>
+        </div>
+        <div class="footer-note">&copy; 2026 Developed by @lucsantosdev. Not affiliated with the official Wordle.</div>
+    </footer>
 
     <script src="js/script.js"></script>
 </body>

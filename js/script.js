@@ -84,10 +84,14 @@ function createBoard() {
 }
 
 function createKeyboard() {
-    var oldRows = document.querySelectorAll(".keyboard-row");
-    oldRows.forEach(function (rowEl) {
-        rowEl.remove();
-    });
+    var keyboardContainer = document.getElementById("keyboard-container");
+    if (!keyboardContainer) {
+        // fallback for old layouts
+        keyboardContainer = document.createElement("div");
+        keyboardContainer.id = "keyboard-container";
+        document.body.appendChild(keyboardContainer);
+    }
+    keyboardContainer.innerHTML = "";
 
     for (var i = 0; i < keyboardLayout.length; i++) {
         var keyboardRow = document.createElement("div");
@@ -117,7 +121,7 @@ function createKeyboard() {
             keyboardRow.appendChild(keyTile);
         }
 
-        document.body.appendChild(keyboardRow);
+        keyboardContainer.appendChild(keyboardRow);
     }
 }
 
